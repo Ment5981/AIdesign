@@ -1,0 +1,14 @@
+.env
+.env.local
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+dist/
+build/
+.DS_Store
+*.psd
+*.log
+api/storage_local/
